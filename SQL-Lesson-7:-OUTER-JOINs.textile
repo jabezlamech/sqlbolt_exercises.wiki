@@ -1,0 +1,2 @@
+1. Find the list of all buildings that have employees
+SELECT DISTINCT a.building_name FROM buildings a LEFT JOIN employees b ON a.building_name = b.building WHERE b.name IS NOT NULL; 
